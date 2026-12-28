@@ -1,5 +1,7 @@
 ---
 name: add-external-skill
+metadata:
+  internal: "true"
 description: 외부 스킬 URL 하나를 받아 gstack의 skills/에 원본과 라이선스를 가져오고 영문·한국어 README를 갱신한다. 사용자가 이 저장소에 외부 스킬을 추가해 달라고 할 때 사용한다.
 ---
 
