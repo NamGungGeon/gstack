@@ -1,0 +1,28 @@
+# gstack
+
+[English](README.md)
+
+직접 만든 스킬과 유용한 외부 스킬을 모아 둔 AI 에이전트 스킬 저장소입니다.
+
+## 설치
+
+```sh
+npx skills add NamGungGeon/gstack
+```
+
+## 스킬
+
+| 이름 | 설명 | 출처 | 라이선스 | 개별 설치 |
+| --- | --- | --- | --- | --- |
+| [hello-world](skills/hello-world/SKILL.md) | `hello world` 한 줄로만 응답합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/hello-world/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill hello-world` |
+
+## 기여
+
+이 저장소는 풀 리퀘스트(PR)를 받지 않습니다.
+
+## 라이선스
+
+- 직접 만든 스킬과 문서에는 [MIT 라이선스](LICENSE.md)를 적용합니다.
+- 외부 스킬은 원본 라이선스와 저작권 고지를 유지합니다.
+
+각 스킬 폴더에서 라이선스 전문을 확인할 수 있습니다.
