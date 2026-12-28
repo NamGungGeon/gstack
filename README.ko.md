@@ -19,6 +19,7 @@ npx skills add NamGungGeon/gstack
 | [in-your-own-words](skills/in-your-own-words/SKILL.md) | 사용자의 목표와 해결하려는 문제를 에이전트가 이해한 대로 다시 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words) | [MIT](skills/in-your-own-words/LICENSE) | `npx skills add NamGungGeon/gstack --skill in-your-own-words` |
 | [why](skills/why/SKILL.md) | 커밋과 PR 논의를 근거로 설계 결정의 이유와 장단점을 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | [MIT](skills/why/LICENSE) | `npx skills add NamGungGeon/gstack --skill why` |
 | [unslop](skills/unslop/SKILL.md) | 글의 의미와 어조를 유지하면서 AI 특유의 표현을 다듬습니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) | [MIT](skills/unslop/LICENSE) | `npx skills add NamGungGeon/gstack --skill unslop` |
+| [code-review](skills/code-review/SKILL.md) | 코드 변경사항을 검토하고 발견한 문제를 심각도별로 보고합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/code-review/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill code-review` |
 
 ## 기여
 
