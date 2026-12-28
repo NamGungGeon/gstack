@@ -15,6 +15,7 @@ npx skills add NamGungGeon/gstack
 | 이름 | 설명 | 출처 | 라이선스 | 개별 설치 |
 | --- | --- | --- | --- | --- |
 | [hello-world](skills/hello-world/SKILL.md) | `hello world` 한 줄로만 응답합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/hello-world/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill hello-world` |
+| [bro](skills/bro/SKILL.md) | 직전 답변을 전문 용어 없이 쉽고 간결하게 다시 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/bro) | [MIT](skills/bro/LICENSE) | `npx skills add NamGungGeon/gstack --skill bro` |
 
 ## 기여
 
