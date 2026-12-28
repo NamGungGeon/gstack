@@ -16,6 +16,7 @@ npx skills add NamGungGeon/gstack
 | --- | --- | --- | --- | --- |
 | [hello-world](skills/hello-world/SKILL.md) | Replies with only `hello world`. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/hello-world/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill hello-world` |
 | [bro](skills/bro/SKILL.md) | Rephrases the last response in plain language. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/bro) | [MIT](skills/bro/LICENSE) | `npx skills add NamGungGeon/gstack --skill bro` |
+| [in-your-own-words](skills/in-your-own-words/SKILL.md) | Restates the user’s goals and the problem they want to solve. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words) | [MIT](skills/in-your-own-words/LICENSE) | `npx skills add NamGungGeon/gstack --skill in-your-own-words` |
 
 ## Contributions
 
