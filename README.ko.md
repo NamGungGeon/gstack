@@ -21,7 +21,7 @@ npx skills add NamGungGeon/gstack
 | [unslop](skills/unslop/SKILL.md) | 글의 의미와 어조를 유지하면서 AI 특유의 표현을 다듬습니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) | [MIT](skills/unslop/LICENSE) | `npx skills add NamGungGeon/gstack --skill unslop` |
 | [code-review](skills/code-review/SKILL.md) | 코드 변경사항을 검토하고 발견한 문제를 심각도별로 보고합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/code-review/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill code-review` |
 | [mermaid](skills/mermaid/SKILL.md) | 순서와 관계를 Mermaid 다이어그램으로 시각화합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/mermaid/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill mermaid` |
-| [torture](skills/torture/SKILL.md) | 합의한 목표를 달성할 때까지 여러 서브에이전트로 가설을 병렬 검증합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/torture/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill torture` |
+| [torture](skills/torture/SKILL.md) | 합의한 목표를 달성할 때까지 작업 공간을 분리한 서브에이전트로 가설을 병렬 검증합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/torture/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill torture` |
 
 ## 기여
 
