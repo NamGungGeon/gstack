@@ -17,6 +17,7 @@ npx skills add NamGungGeon/gstack
 | [hello-world](skills/hello-world/SKILL.md) | `hello world` 한 줄로만 응답합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/hello-world/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill hello-world` |
 | [bro](skills/bro/SKILL.md) | 직전 답변을 전문 용어 없이 쉽고 간결하게 다시 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/bro) | [MIT](skills/bro/LICENSE) | `npx skills add NamGungGeon/gstack --skill bro` |
 | [in-your-own-words](skills/in-your-own-words/SKILL.md) | 사용자의 목표와 해결하려는 문제를 에이전트가 이해한 대로 다시 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words) | [MIT](skills/in-your-own-words/LICENSE) | `npx skills add NamGungGeon/gstack --skill in-your-own-words` |
+| [why](skills/why/SKILL.md) | 커밋과 PR 논의를 근거로 설계 결정의 이유와 장단점을 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | [MIT](skills/why/LICENSE) | `npx skills add NamGungGeon/gstack --skill why` |
 
 ## 기여
 
