@@ -20,6 +20,7 @@ npx skills add NamGungGeon/gstack
 | [why](skills/why/SKILL.md) | 커밋과 PR 논의를 근거로 설계 결정의 이유와 장단점을 설명합니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | [MIT](skills/why/LICENSE) | `npx skills add NamGungGeon/gstack --skill why` |
 | [unslop](skills/unslop/SKILL.md) | 글의 의미와 어조를 유지하면서 AI 특유의 표현을 다듬습니다. | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) | [MIT](skills/unslop/LICENSE) | `npx skills add NamGungGeon/gstack --skill unslop` |
 | [code-review](skills/code-review/SKILL.md) | 코드 변경사항을 검토하고 발견한 문제를 심각도별로 보고합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/code-review/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill code-review` |
+| [mermaid](skills/mermaid/SKILL.md) | 순서와 관계를 Mermaid 다이어그램으로 시각화합니다. | [@NamGungGeon](https://github.com/NamGungGeon) | [MIT](skills/mermaid/LICENSE.md) | `npx skills add NamGungGeon/gstack --skill mermaid` |
 
 ## 기여
 
